@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Dounia 
 
-<!--
-**dounia959/dounia959** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science Student | Software Developer | Aspiring Researcher**
 
-Here are some ideas to get you started:
+I'm passionate about technology, problem-solving, and building solutions that make a difference.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring different areas of computer science, working on practical projects, learning new technologies, and understanding how things work beyond the surface
+
+### A Little About Me
+
+-  Studying Computer Science with a focus on AI .
+- Interested in software engineering and intelligent systems.
+- Exploring cybersecurity and secure application development.
+- Interested in scientific research and emerging technologies.
+
+
+### Let's Connect
+
+- 📧 Email: [dounia.saighi@ensia.edu.dz](mailto:dounia.saighi@ensia.edu.dz)
+- 💼 GitHub: [@dounia959](https://github.com/dounia959)
+
+---
+
+*Curiosity drives me.*
